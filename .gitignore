@@ -1,0 +1,33 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dependencies
+node_modules/
+
+# Build and generated output
+dist/
+build/
+out/
+coverage/
+
+# Logs and caches
+*.log
+.cache/
+*.tmp
